@@ -1,6 +1,6 @@
 const express = require("express");
 const cors = require("cors");
-
+const connectDB = require("./config/db");
 const tourRoutes = require("./routes/tourRoutes");
 const bookingRoutes = require("./routes/bookingRoutes");
 
@@ -23,7 +23,19 @@ app.use(cors({
 }));
 
 app.use(express.json());
+app.use(async(req, res, next) => {
+    try {
+        await connectDB();
+        next();
+    } catch (error) {
+        console.error("Database connection failed:", error.message);
 
+        return res.status(500).json({
+            success: false,
+            message: "Database connection failed"
+        });
+    }
+});
 // API Routes
 app.use("/api/tours", tourRoutes);
 app.use("/api/bookings", bookingRoutes);
