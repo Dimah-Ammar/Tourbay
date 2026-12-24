@@ -1,0 +1,331 @@
+.createdTours {
+    width: 100%;
+    min-height: 70vh;
+    padding: 45px 8%;
+    background-color: #ffffff;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.pageHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.pageHeader h1 {
+    color: #24243f;
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.pageHeader p {
+    color: #777777;
+    font-size: 15px;
+}
+
+.addButton {
+    display: inline-block;
+    padding: 12px 20px;
+    background-color: #f28c45;
+    color: #ffffff;
+    text-decoration: none;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.addButton:hover {
+    background-color: #e8752d;
+}
+
+.totalTours {
+    color: #555555;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.tourGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.tourCard {
+    overflow: hidden;
+    background-color: #ffffff;
+    border: 1px solid #eeeeee;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tourCard:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+.tourImage {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+}
+
+.tourInfo {
+    padding: 20px;
+}
+
+.tourInfo h2 {
+    color: #24243f;
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.location {
+    color: #777777;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.price {
+    color: #f28c45;
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.duration {
+    color: #666666;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.actions {
+    display: flex;
+    gap: 9px;
+}
+
+.viewButton,
+.editButton,
+.deleteButton {
+    flex: 1;
+    padding: 10px 8px;
+    text-align: center;
+    text-decoration: none;
+    border: none;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.viewButton {
+    background-color: #eef1f8;
+    color: #24243f;
+}
+
+.viewButton:hover {
+    background-color: #dce2f0;
+}
+
+.editButton {
+    background-color: #fff3e9;
+    color: #e8752d;
+}
+
+.editButton:hover {
+    background-color: #ffe5d2;
+}
+
+.deleteButton {
+    background-color: #fff0f0;
+    color: #c0392b;
+}
+
+.deleteButton:hover {
+    background-color: #ffe0e0;
+}
+
+.deleteButton:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.emptyMessage {
+    text-align: center;
+    padding: 70px 20px;
+    background-color: #fafafa;
+    border-radius: 12px;
+}
+
+.emptyMessage h2 {
+    color: #24243f;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.emptyMessage p {
+    color: #777777;
+    margin-bottom: 22px;
+}
+
+.errorMessage {
+    padding: 13px 16px;
+    margin-bottom: 20px;
+    background-color: #fff0f0;
+    color: #c0392b;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+@media (max-width: 950px) {
+    .tourGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .createdTours {
+        padding: 30px 5%;
+    }
+    .pageHeader {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+    .pageHeader h1 {
+        font-size: 28px;
+    }
+    .tourGrid {
+        grid-template-columns: 1fr;
+    }
+    .tourImage {
+        height: 220px;
+    }
+}
+
+@media (max-width: 380px) {
+    .actions {
+        flex-direction: column;
+    }
+}
+
+.modalOverlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(20, 20, 35, 0.65);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 1000;
+}
+
+.deleteModal {
+    width: 100%;
+    max-width: 420px;
+    padding: 35px 30px;
+    background-color: #ffffff;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+    animation: popupAppear 0.25s ease;
+}
+
+.deleteIcon {
+    width: 55px;
+    height: 55px;
+    margin: 0 auto 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff0f0;
+    color: #c0392b;
+    border-radius: 50%;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.deleteModal h2 {
+    color: #24243f;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.deleteModal p {
+    color: #777777;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.modalActions {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.cancelButton,
+.confirmDeleteButton {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.cancelButton {
+    background-color: #eeeeee;
+    color: #24243f;
+}
+
+.cancelButton:hover {
+    background-color: #dddddd;
+}
+
+.confirmDeleteButton {
+    background-color: #c0392b;
+    color: #ffffff;
+}
+
+.confirmDeleteButton:hover {
+    background-color: #a93226;
+}
+
+.cancelButton:disabled,
+.confirmDeleteButton:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+@keyframes popupAppear {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@media (max-width: 450px) {
+    .deleteModal {
+        padding: 28px 20px;
+    }
+    .modalActions {
+        flex-direction: column;
+    }
+}

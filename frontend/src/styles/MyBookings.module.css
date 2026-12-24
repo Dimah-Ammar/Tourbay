@@ -1,0 +1,298 @@
+.myBookings {
+    width: 100%;
+    min-height: 70vh;
+    padding: 40px 8%;
+}
+
+.myBookings h1 {
+    color: #24243f;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+
+/* Booking Tiles */
+
+.bookingList {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.bookingCard {
+    background-color: #ffffff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.bookingCard:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+
+/* Tour Image */
+
+.bookingImage {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* Booking Content */
+
+.bookingContent {
+    padding: 20px;
+}
+
+.bookingContent h2 {
+    color: #24243f;
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.bookingLocation {
+    color: #777777;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.bookingPrice {
+    color: #f28c45;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+
+/* Booking Details */
+
+.bookingDetails {
+    border-top: 1px solid #eeeeee;
+    padding-top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.bookingDetails p {
+    color: #555555;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.bookingDetails strong {
+    color: #24243f;
+}
+
+
+/* Cancel Button */
+
+.bookingCard button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 11px 22px;
+    background-color: #f28c45;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.bookingCard button:hover {
+    background-color: #e8752d;
+}
+
+
+/* Success Message */
+
+.successMessage {
+    padding: 13px 16px;
+    margin-bottom: 25px;
+    background-color: #e8f7ed;
+    color: #267344;
+    border-radius: 8px;
+}
+
+
+/* Confirmation Modal */
+
+.modalOverlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.55);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 1000;
+}
+
+.confirmModal {
+    width: 100%;
+    max-width: 430px;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+    animation: modalAppear 0.25s ease;
+}
+
+@keyframes modalAppear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.confirmModal h2 {
+    color: #24243f;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.confirmModal p {
+    color: #666666;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.modalWarning {
+    margin-top: 10px;
+    color: #e8752d !important;
+    font-size: 13px !important;
+}
+
+.errorMessage {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #fff0f0;
+    color: #c0392b !important;
+    border-radius: 6px;
+    font-size: 13px !important;
+}
+
+.modalActions {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.modalActions button {
+    flex: 1;
+    padding: 12px 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.keepButton {
+    background-color: #eeeeee;
+    color: #333333;
+}
+
+.keepButton:hover {
+    background-color: #dddddd;
+}
+
+.confirmButton {
+    background-color: #f28c45;
+    color: #ffffff;
+}
+
+.confirmButton:hover {
+    background-color: #e8752d;
+}
+
+.modalActions button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+
+/* Tour Status Indicator */
+
+.bookingStatus {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 13px;
+    background-color: #ffffff;
+    border-radius: 20px;
+    color: #24243f;
+    font-size: 13px;
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+    z-index: 2;
+}
+
+.bookingCard {
+    position: relative;
+}
+
+.statusUpcoming,
+.statusOngoing,
+.statusPast,
+.statusUnknown {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.statusUpcoming {
+    background-color: #27ae60;
+}
+
+.statusOngoing {
+    background-color: #3498db;
+}
+
+.statusPast {
+    background-color: #999999;
+}
+
+.statusUnknown {
+    background-color: #f39c12;
+}
+
+
+/* Responsive Layout */
+
+@media (max-width: 1000px) {
+    .bookingList {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .myBookings {
+        padding: 30px 5%;
+    }
+    .bookingList {
+        grid-template-columns: 1fr;
+    }
+    .confirmModal {
+        padding: 24px;
+    }
+    .modalActions {
+        flex-direction: column;
+    }
+}

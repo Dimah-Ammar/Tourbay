@@ -1,0 +1,463 @@
+.tours {
+    width: 100%;
+    min-height: 70vh;
+    padding: 40px 8%;
+}
+
+.exploreHero {
+    width: 100%;
+    min-height: 650px;
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+.exploreHero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.15);
+}
+
+.searchPanel {
+    position: absolute;
+    bottom: 50px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 85%;
+    max-width: 1200px;
+    padding: 25px 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    z-index: 1;
+}
+
+.searchField {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    position: relative;
+}
+
+.searchField label {
+    font-size: 15px;
+    font-weight: 600;
+    color: #222222;
+}
+
+.searchField input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dddddd;
+    border-radius: 6px;
+    outline: none;
+    font-size: 14px;
+}
+
+.searchButton {
+    padding: 14px 30px;
+    background-color: #f28c45;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.searchButton:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+
+/* Popular Destinations */
+
+.popularDestinations {
+    width: 100%;
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 0 8%;
+    text-align: center;
+}
+
+.popularDestinations h2 {
+    font-size: 28px;
+    color: #222222;
+    margin-bottom: 25px;
+}
+
+.destinationList {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.destinationList button {
+    padding: 12px 25px;
+    border: 1px solid #f28c45;
+    border-radius: 25px;
+    background-color: #ffffff;
+    color: #f28c45;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.destinationList button:hover {
+    background-color: #f28c45;
+    color: #ffffff;
+}
+
+
+/* Calendar */
+
+.calendar {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 280px;
+    padding: 15px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+    z-index: 20;
+}
+
+.calendarHeader {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.calendarHeader button {
+    border: none;
+    background: none;
+    font-size: 18px;
+    cursor: pointer;
+    color: #333333;
+}
+
+.calendarMonths {
+    display: flex;
+    gap: 0px;
+}
+
+.calendarMonth {
+    flex: 1;
+    min-width: 0;
+}
+
+.calendarMonth h4 {
+    font-size: 14px;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.calendarDays {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 5px;
+    text-align: center;
+}
+
+.calendarDays span {
+    font-size: 11px;
+    color: #777777;
+}
+
+.calendarDays button {
+    border: none;
+    background: none;
+    padding: 7px 0;
+    font-size: 12px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.calendarDays button:hover {
+    background-color: #f28c45;
+    color: #ffffff;
+}
+
+.selectedDay {
+    background-color: #f28c45 !important;
+    color: #ffffff !important;
+    border-radius: 50%;
+    font-weight: 600;
+}
+
+.calendarDays button:disabled {
+    color: #cccccc;
+    cursor: not-allowed;
+    background-color: transparent;
+}
+
+
+/* Price Dropdown */
+
+.priceDropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 230px;
+    padding: 15px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+    z-index: 20;
+}
+
+.priceDropdown h3 {
+    font-size: 15px;
+    margin: 0;
+    color: #222222;
+}
+
+.priceInputs {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.priceInputs input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #dddddd;
+    border-radius: 6px;
+    outline: none;
+    font-size: 13px;
+}
+
+.priceDropdown button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    background-color: #ff8a00;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.priceDropdown button:hover {
+    background-color: #e87900;
+}
+
+.priceDropdown button:last-child {
+    background-color: #eeeeee;
+    color: #333333;
+}
+
+.priceDropdown button:last-child:hover {
+    background-color: #dddddd;
+}
+
+.priceError {
+    color: #dc2626;
+    font-size: 12px;
+    margin: 8px 0 0;
+    font-weight: 500;
+}
+
+
+/* Location Dropdown */
+
+.locationDropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+    z-index: 20;
+    padding: 8px 0;
+}
+
+.locationDropdown button {
+    width: 100%;
+    padding: 10px 12px;
+    background: none;
+    border: none;
+    text-align: left;
+    color: #333333;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.locationDropdown button:hover {
+    background-color: #f3f3f3;
+}
+
+.locationDropdown p {
+    padding: 10px 12px;
+    margin: 0;
+    color: #888888;
+    font-size: 13px;
+}
+
+
+/* Search Results */
+
+.searchResults {
+    width: 100%;
+    max-width: 1200px;
+    margin: 60px auto;
+}
+
+.searchResults h2 {
+    font-size: 28px;
+    color: #222222;
+    margin-bottom: 25px;
+}
+
+.resultsMessage {
+    font-size: 16px;
+    color: #666666;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+
+/* Tour Cards */
+
+.resultsGrid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.resultCard {
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.10);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.resultCard:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.resultImage {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.resultContent {
+    padding: 20px;
+}
+
+.resultContent h3 {
+    font-size: 19px;
+    color: #222222;
+    margin: 0 0 12px;
+}
+
+.resultContent p {
+    font-size: 14px;
+    color: #666666;
+    margin: 8px 0;
+}
+
+.resultPrice {
+    font-size: 18px !important;
+    font-weight: 700;
+    color: #f28c45 !important;
+    margin-top: 15px !important;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+    .exploreHero {
+        min-height: 550px;
+        background-size: contain;
+        background-position: top center;
+        background-repeat: no-repeat;
+        background-color: #e8e8e8;
+    }
+    .searchPanel {
+        width: 90%;
+        bottom: 5px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+    }
+    .searchField {
+        width: 100%;
+    }
+    .searchField label {
+        font-size: 13px;
+    }
+    .searchField input {
+        font-size: 12px;
+        padding: 10px;
+    }
+    .searchButton {
+        width: 100%;
+        font-size: 13px;
+        padding: 12px;
+    }
+    .popularDestinations {
+        margin: 35px auto;
+        padding: 0 5%;
+    }
+    .popularDestinations h2 {
+        font-size: 24px;
+    }
+    .destinationList {
+        gap: 10px;
+    }
+    .destinationList button {
+        padding: 10px 18px;
+        font-size: 14px;
+    }
+    .calendar {
+        width: 260px;
+        left: 50%;
+        transform: translateX(-50%);
+        padding: 12px;
+    }
+    .calendarDays {
+        gap: 3px;
+    }
+    .calendarDays button {
+        padding: 6px 0;
+        font-size: 11px;
+    }
+    .searchResults {
+        margin: 40px auto;
+    }
+    .searchResults h2 {
+        font-size: 24px;
+    }
+    .resultsGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+    .resultImage {
+        height: 190px;
+    }
+}
+
+@media (max-width: 480px) {
+    .resultsGrid {
+        grid-template-columns: 1fr;
+    }
+}

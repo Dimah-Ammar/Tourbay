@@ -1,0 +1,222 @@
+.addTour {
+    width: 100%;
+    min-height: 70vh;
+    padding: 45px 8%;
+    background-color: #ffffff;
+}
+
+.formContainer {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.formContainer h1 {
+    color: #24243f;
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #777777;
+    font-size: 15px;
+    margin-bottom: 35px;
+}
+
+.formContainer form h2 {
+    color: #24243f;
+    font-size: 22px;
+    margin: 35px 0 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.formGrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.formGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 20px;
+}
+
+.formGroup label {
+    color: #24243f;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.formGroup input,
+.formGroup textarea {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1.5px solid #b8bdc7;
+    border-radius: 8px;
+    outline: none;
+    color: #333333;
+    background-color: #ffffff;
+    font-size: 14px;
+    font-family: inherit;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.formGroup input:hover,
+.formGroup textarea:hover {
+    border-color: #888f9e;
+}
+
+.formGroup input:focus,
+.formGroup textarea:focus {
+    border-color: #f28c45;
+    box-shadow: 0 0 0 3px rgba(242, 140, 69, 0.15);
+}
+
+.formGroup textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+
+.formGroup input[readonly] {
+    background-color: #f7f7f7;
+    cursor: not-allowed;
+    border-color: #d0d3da;
+}
+
+.formGroup small {
+    color: #777777;
+    font-size: 12px;
+}
+
+.itineraryCard {
+    padding: 22px;
+    margin-bottom: 20px;
+    background-color: #fafafa;
+    border: 1px solid #dddddd;
+    border-radius: 12px;
+}
+
+.itineraryHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.itineraryHeader h3 {
+    color: #24243f;
+    font-size: 18px;
+}
+
+.removeButton {
+    padding: 7px 13px;
+    background-color: #fff0f0;
+    color: #c0392b;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.removeButton:hover {
+    background-color: #ffe0e0;
+}
+
+.addDayButton {
+    padding: 11px 18px;
+    background-color: #fff3e9;
+    color: #e8752d;
+    border: 1px solid #f28c45;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.addDayButton:hover {
+    background-color: #ffe5d2;
+}
+
+.featuredOption {
+    margin: 30px 0;
+}
+
+.featuredOption label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #24243f;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.featuredOption input {
+    width: 17px;
+    height: 17px;
+    accent-color: #f28c45;
+    cursor: pointer;
+}
+
+.submitButton {
+    width: 100%;
+    padding: 15px;
+    background-color: #f28c45;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.submitButton:hover {
+    background-color: #e8752d;
+}
+
+.submitButton:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.errorMessage,
+.successMessage {
+    padding: 13px 16px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.errorMessage {
+    background-color: #fff0f0;
+    color: #c0392b;
+}
+
+.successMessage {
+    background-color: #e8f7ed;
+    color: #267344;
+}
+
+@media (max-width: 650px) {
+    .addTour {
+        padding: 30px 5%;
+    }
+    .formContainer h1 {
+        font-size: 28px;
+    }
+    .formGrid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+    .formContainer form h2 {
+        font-size: 20px;
+    }
+    .itineraryCard {
+        padding: 16px;
+    }
+}

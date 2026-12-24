@@ -1,0 +1,285 @@
+.tourDetails {
+    width: 100%;
+    min-height: 70vh;
+    padding: 40px 5%;
+    background-color: #ffffff;
+}
+
+.detailsContainer {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+/* Tour Heading */
+
+.detailsHeader {
+    margin-bottom: 25px;
+}
+
+.detailsHeader h1 {
+    font-size: 34px;
+    color: #24243f;
+    margin-bottom: 12px;
+}
+
+.detailsInfo {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 22px;
+}
+
+.detailsInfo p {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: #777777;
+}
+
+.detailsInfo p svg {
+    color: #f16f5b;
+    font-size: 17px;
+    flex-shrink: 0;
+}
+
+
+/* Photo Gallery */
+
+.photoGallery {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    grid-template-rows: repeat(2, 145px);
+    grid-auto-rows: 145px;
+    grid-auto-flow: row dense;
+    gap: 12px;
+    margin: 20px 0 30px;
+}
+
+.galleryImage {
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+}
+
+.mainGalleryImage {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+}
+
+.galleryImage:nth-child(2):last-child {
+    grid-row: 1 / span 2;
+}
+
+.galleryImage:nth-child(2):nth-last-child(2),
+.galleryImage:nth-child(3):last-child {
+    grid-row: 1 / span 2;
+}
+
+
+/* Description */
+
+.descriptionSection {
+    padding: 10px 0 30px;
+    text-align: center;
+}
+
+.detailsDescription {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #666666;
+}
+
+
+/* What's Included */
+
+.includedSection {
+    padding: 25px 0;
+    border-top: 1px solid #eeeeee;
+}
+
+.includedSection h2,
+.itinerarySection h2 {
+    font-size: 27px;
+    color: #24243f;
+    margin-bottom: 22px;
+}
+
+.facilitiesList {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0 30px;
+}
+
+.facilityItem {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 12px;
+    border-bottom: 1px solid #e8e8e8;
+    font-size: 14px;
+    color: #444444;
+}
+
+.facilityCheck {
+    width: 18px;
+    height: 18px;
+    min-width: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: #fff0eb;
+    color: #f16f5b;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+
+/* Itinerary */
+
+.itinerarySection {
+    padding: 30px 0;
+    border-top: 1px solid #eeeeee;
+}
+
+.itineraryList {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.itineraryItem {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 20px;
+    min-height: 145px;
+    background-color: #ffffff;
+    border: 1px solid #eeeeee;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.itineraryItem:hover {
+    transform: translateY(-6px);
+    border-color: #f16f5b;
+    box-shadow: 0 8px 20px rgba(241, 111, 91, 0.15);
+}
+
+.itineraryDay {
+    color: #24243f;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.itineraryContent h3 {
+    font-size: 15px;
+    color: #333333;
+    margin-bottom: 8px;
+}
+
+.itineraryContent p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #666666;
+}
+
+
+/* Book Tour Button */
+
+.bookTourSection {
+    display: flex;
+    justify-content: center;
+    padding: 0 0 20px;
+}
+
+.bookTourButton {
+    display: inline-block;
+    min-width: 180px;
+    padding: 13px 35px;
+    background-color: #f16f5b;
+    color: #ffffff;
+    text-align: center;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 9px;
+    transition: background-color 0.3s ease;
+}
+
+.bookTourButton:hover {
+    background-color: #df5b48;
+}
+
+
+/* Messages */
+
+.detailsMessage {
+    text-align: center;
+    padding: 60px 15px;
+    font-size: 18px;
+    color: #666666;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+    .tourDetails {
+        padding: 30px 5%;
+    }
+    .detailsHeader h1 {
+        font-size: 28px;
+    }
+    .photoGallery {
+        grid-template-columns: 1.5fr 1fr;
+        grid-template-rows: repeat(2, 130px);
+        grid-auto-rows: 130px;
+    }
+    .mainGalleryImage {
+        grid-column: 1;
+        grid-row: 1 / span 2;
+    }
+    .detailsInfo {
+        gap: 12px 18px;
+    }
+    .includedSection h2,
+    .itinerarySection h2 {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    .detailsHeader h1 {
+        font-size: 24px;
+    }
+    .photoGallery {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: 200px;
+        grid-auto-rows: 140px;
+        gap: 8px;
+    }
+    .mainGalleryImage {
+        grid-column: 1 / -1;
+        grid-row: auto;
+    }
+    .detailsInfo {
+        gap: 10px 15px;
+    }
+    .facilitiesList {
+        grid-template-columns: 1fr;
+    }
+    .includedSection h2,
+    .itinerarySection h2 {
+        font-size: 22px;
+    }
+    .itineraryList {
+        grid-template-columns: 1fr;
+    }
+}
