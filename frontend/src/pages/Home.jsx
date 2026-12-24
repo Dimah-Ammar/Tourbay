@@ -1,7 +1,7 @@
 import styles from '../styles/Home.module.css'
-import hero1 from '../assets/hero-1.png'
-import hero2 from '../assets/hero-2.png'
-import hero3 from '../assets/hero-3.png'
+import hero1 from '../assets/hero-1.webp'
+import hero2 from '../assets/hero-2.webp'
+import hero3 from '../assets/hero-3.webp'
 
 function Home() {
   return (

@@ -1,5 +1,5 @@
 import styles from '../styles/Tours.module.css'
-import exploreImage from '../assets/explore.png'
+import exploreImage from '../assets/explore.webp'
 import { useState, useRef, useEffect } from 'react'
 import { getTours } from '../services/tourService'
 import { Link } from 'react-router-dom'
@@ -474,3 +474,4 @@ function Tours() {
 }
 
 export default Tours
+
